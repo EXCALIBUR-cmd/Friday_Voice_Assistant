@@ -1,0 +1,24 @@
+{
+  "SPOTIFY_CLIENT_ID": "",
+  "SPOTIFY_CLIENT_SECRET": "",
+  "SPOTIFY_REDIRECT_URI": "http://127.0.0.1:8888/callback",
+  "GOOGLE_API_KEY": "",
+  "GOOGLE_CSE_ID": "",
+  "OPENWEATHERMAP_API_KEY": "",
+
+  "WAKE_WORD": "friday",
+  "WHISPER_MODEL": "base",
+  "DEFAULT_CITY": "Dehradun",
+  "LISTEN_SECONDS": 3,
+  "COMMAND_SECONDS": 5,
+
+  "CONTACTS": {
+    "mom": "+911234567890",
+    "mani": "+911234567890"
+  },
+  "ALIASES": {
+    "money": "mani",
+    "many": "mani",
+    "mummy": "mom"
+  }
+}

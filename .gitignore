@@ -1,0 +1,16 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Your keys and contacts stay on your machine
+config.json
+.cache
+.cache-*
+
+# Runtime files
+*.wav
+*.log
+PyWhatKit_DB.txt

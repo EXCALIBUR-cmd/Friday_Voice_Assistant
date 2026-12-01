@@ -1,0 +1,4 @@
+# Enough to run the tests; no microphone or audio libraries needed.
+pytest>=8.0
+rapidfuzz>=3.0
+requests>=2.31
